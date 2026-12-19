@@ -1,0 +1,22 @@
+{
+ "name": "tiktok-phishing-bot",
+ "version": "1.0.0",
+ "description": "Phishing website that collects credentials and sends them to a Telegram bot, then forces a payload download.",
+ "main": "server.js",
+ "scripts": {
+ "start": "node server.js",
+ "dev": "node server.js"
+ },
+ "keywords": [
+ "phishing",
+ "telegram",
+ "tiktok",
+ "bot",
+ "payload"
+ ],
+ "author": "",
+ "license": "ISC",
+ "dependencies": {
+ "node-fetch": "^3.3.2"
+ }
+}
